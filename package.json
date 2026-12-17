@@ -1,0 +1,1 @@
+{"name":"le-dernier-herbier","version":"1.0.0","private":true,"type":"module","description":"Aventure statique Three.js, sans build step","scripts":{"test":"node --test story.test.js"}}
